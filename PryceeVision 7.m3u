@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="CVM" tvg-name="CVM Television" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/4a/CVM_TV_logo.png" group-title="Jamaica",CVM TV
+https://live-ak.vimeocdn.com/exp=1761934206~acl=%2F972ef150-d8f2-47a2-93a9-4656a254bc9f_fmp4%2F%2A~hmac=0f616429b4465ccedc26b6873d701cbfc6c0ad3d97f1a4b553832b367783528e/972ef150-d8f2-47a2-93a9-4656a254bc9f_fmp4/avc/hls.m3u8
+#EXTINF:-1 tvg-id="TVJ" tvg-name="Television Jamaica" group-title="Jamaica",TVJ
+https://vod2live.univtec.com/manifest/a99a1804-dc83-411f-8c1c-b62f08cdfa59/1160000.m3u8
